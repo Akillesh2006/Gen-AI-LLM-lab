@@ -1,0 +1,8 @@
+Experiment 6: RETRIEVAL-AUGMENTED GENERATION (RAG) SYSTEM USING VECTOR DATABASES
+
+Retrieved Context: ['Retrieval-Augmented Generation combines document retrieval with text generation.', 'Vector databases store embeddings and support fast similarity search.']
+
+Answer: RAG combines document retrieval with text generation using vector databases.
+
+RESULT:
+A Retrieval-Augmented Generation system was successfully implemented using FAISS as the vector database, producing answers grounded in retrieved document context.

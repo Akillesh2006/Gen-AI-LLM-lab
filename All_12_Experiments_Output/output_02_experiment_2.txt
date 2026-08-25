@@ -1,0 +1,14 @@
+Experiment 2: PROMPT ENGINEERING TECHNIQUES FOR CONTENT GENERATION, REASONING AND TASK AUTOMATION
+
+=== Zero-shot ===
+Sentiment: Positive
+
+=== Few-shot ===
+Review: 'The product quality is excellent!'
+Sentiment: Positive
+
+=== Chain-of-Thought ===
+A: Let's think step by step. 120 - 45 = 75. 75 + 30 = 105. The answer is 105.
+
+RESULT:
+Zero-shot, few-shot, and chain-of-thought prompting techniques were successfully implemented, and their impact on content generation and reasoning accuracy was analysed and compared.

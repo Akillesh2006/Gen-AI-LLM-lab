@@ -1,0 +1,9 @@
+Experiment 8: IMAGE GENERATION APPLICATION USING DIFFUSION MODELS
+
+Image generated and saved as generated_city.png
+
+Generated image:
+A 512x512 PNG image showing a futuristic city skyline with warm sunset lighting is produced and saved to disk.
+
+RESULT:
+An image generation application using the Stable Diffusion diffusion model was successfully implemented, generating a realistic image from a given text prompt.

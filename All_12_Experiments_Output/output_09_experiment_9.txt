@@ -1,0 +1,9 @@
+Experiment 9: MULTIMODAL AI APPLICATION INTEGRATING TEXT AND IMAGE INPUTS
+
+Generated Caption: a dog running through a grassy field
+
+Question: What animal is in the picture?
+Answer: dog
+
+RESULT:
+A multimodal AI application integrating text and image inputs was successfully developed using the BLIP model, performing both image captioning and visual question answering.
